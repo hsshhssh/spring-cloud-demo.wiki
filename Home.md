@@ -3,11 +3,16 @@ Welcome to the spring-cloud-demo wiki!
 基于spring cloud的简单微服务
 
 主要特性：
-1. 使用zookeeper当作配置中心，支持配置动态修改\n
+1. 使用zookeeper当作配置中心，支持配置动态修改
+
 2. 使用zookeeper当作注册中心，支持路由均衡负载，路由规则动态修改
+
 3. 主从数据库配置，切换
+
 4. 参数校验，敏感信息过滤
+
 5. 通用mybatis，dao层、model层、xml代码自动生成
+
 
 启动步骤：
 1、准备工作： 
