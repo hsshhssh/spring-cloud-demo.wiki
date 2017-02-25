@@ -26,7 +26,7 @@ Welcome to the spring-cloud-demo wiki!
 2、配置数据库：（默认使用主库）
 
   主库配置：
-     路径：/component/db/crm/seviceA/master
+     zk路径：/component/db/crm/seviceA/master
 
      配置：url=jdbc:mysql://localhost:3306/test?useUnicode=true&characterEncoding=UTF-8 
 
