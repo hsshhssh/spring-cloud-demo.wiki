@@ -41,3 +41,12 @@ Welcome to the spring-cloud-demo wiki!
   spring.cloud.zookeeper.connect-string=127.0.0.1:2181
 
 4、启动项目service-hello即可
+
+
+启动service-hello后，一个简单的服务就完成了，在controller层、service层、持久层开发业务代码，就可以接受并且处理请求了。
+
+如果单个服务就满足需求的话，那看到这里的话就足够了。
+
+但是一个分布式系统中往往存在多个服务，甚至一个服务要启动多个实例，并且需要一个网关来分发、过滤外部请求等。
+
+启动service-zuul、service-world（注意都需要配置环境变量spring.cloud.zookeeper.connect-string=127.0.0.1:2181），其中service-zuul是网关，外部请求通过该服务来过滤并分发。service-world和service-hello一样，都是分布式系统业务服务。
